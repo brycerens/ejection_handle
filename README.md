@@ -17,7 +17,7 @@ Connects a physical button to DCS World using an ESP32-S2 or ESP32-S3.
 1. Plug your cable into the **UART** port.
 2. Run these commands:
 ```cmd
-idf.py set-target esp32s3
+idf.py set-target esp32s2
 idf.py build
 idf.py -p COM flash monitor
 ```
@@ -28,7 +28,7 @@ idf.py -p COM flash monitor
 2. **Hold down the BOOT button** on the board, **press the RESET button**, then **let go of BOOT**.
 3. Run these commands:
 ```cmd
-idf.py set-target esp32s3
+idf.py set-target esp32s2
 idf.py build
 idf.py -p COM flash monitor
 ```
