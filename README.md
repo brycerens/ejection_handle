@@ -1,9 +1,9 @@
 # F-16C Ejection Handle
 
-Connects a physical cockpit ejection handle to DCS World using an ESP32-S2 or ESP32-S3.
+Connects a physical button to DCS World using an ESP32-S2 or ESP32-S3.
 
 ## Wiring
-* **Eject Switch:** Connect between **GPIO 14** and **GND** (Uses internal pull-up resistor).
+* **Button:** Connect between **GPIO 14** and **GND** (Uses internal pull-up resistor).
 * **DCS World:** When using it, your USB cable must be plugged into the port labeled **"USB"** (Native USB) on the ESP32.
 
 ## What It Does
