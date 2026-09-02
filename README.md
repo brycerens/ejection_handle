@@ -19,9 +19,9 @@ Connects a physical button to DCS World using an ESP32-S2 or ESP32-S3.
 ```cmd
 idf.py set-target esp32s2
 idf.py build
-idf.py -p COM flash monitor
+idf.py -p COM3 flash monitor
 ```
-*(Replace `COM` with your actual COM port)*
+*(Replace `COM3` with your actual COM port)*
 
 ### Option B: Native USB Port
 1. Plug your cable into the **USB** port.
@@ -30,6 +30,6 @@ idf.py -p COM flash monitor
 ```cmd
 idf.py set-target esp32s2
 idf.py build
-idf.py -p COM flash monitor
+idf.py -p COM4 flash monitor
 ```
-*(Replace `COM` with your actual COM port)*
+*(Replace `COM4` with your actual COM port)*
