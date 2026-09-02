@@ -45,9 +45,9 @@ static char serial_str[18]; // "AA:BB:CC:DD:EE:FF"
 const char *hid_string_descriptor[] = {
     (char[]){0x09, 0x04},     // Language ID = English (US)
     "Bryce Rensberger",       // iManufacturer
-    "F-16C Ejection Handle",  // iProduct
+    "Ejection Handle",  // iProduct
     serial_str,               // iSerialNumber (generated at runtime)
-    "HID Joystick",           // iInterface
+    "Joystick",           // iInterface
 };
 
 /************* Device descriptor ****************/
@@ -60,8 +60,8 @@ const tusb_desc_device_t my_device_desc = {
     .bDeviceSubClass    = 0x00,
     .bDeviceProtocol    = 0x00,
     .bMaxPacketSize0    = 64,
-    .idVendor           = 0xF16C,       // VID
-    .idProduct          = 0x0001,       // PID
+    .idVendor           = 0x303A,       // VID
+    .idProduct          = 0x4004,       // PID
     .bcdDevice          = 0x0100,
     .iManufacturer      = 1,
     .iProduct           = 2,
