@@ -16,7 +16,7 @@ static const char *TAG = "joystick";
 
 #define TUSB_DESC_TOTAL_LEN (TUD_CONFIG_DESC_LEN + TUD_HID_DESC_LEN)
 
-/* HID report descriptor: 1 joystick button */
+/* HID report descriptor */
 const uint8_t hid_report_descriptor[] = {
     0x05, 0x01,        // Usage Page (Generic Desktop)
     0x09, 0x04,        // Usage (Joystick)
@@ -43,10 +43,10 @@ const uint8_t hid_report_descriptor[] = {
 static char serial_str[18]; // "AA:BB:CC:DD:EE:FF"
 
 const char *hid_string_descriptor[] = {
-    (char[]){0x09, 0x04},     // Language ID = English (US)
+    (char[]){0x09, 0x04},     // Language ID
     "Bryce Rensberger",       // iManufacturer
     "Ejection Handle",  // iProduct
-    serial_str,               // iSerialNumber (generated at runtime)
+    serial_str,               // iSerialNumber
     "Joystick",           // iInterface
 };
 
@@ -121,7 +121,7 @@ static void send_joy_button_1(void)
 {
     joystick_report_t report = {0};
 
-    // First 2 pulses
+    // First 2 presses
     for (int i = 0; i < 2; i++)
     {
         report.button = 0x01;
@@ -209,9 +209,9 @@ static void usb_task(void *arg)
 
 void app_main(void)
 {
-    ESP_LOGI(TAG, "Initializing 1-button joystick");
+    ESP_LOGI(TAG, "Initializing ejection handle");
 
-    /* Generate serial number from ESP32 base MAC */
+    /* Generate serial number from ESP32 base MAC address */
     uint8_t mac[6];
     esp_read_mac(mac, ESP_MAC_BASE);
     snprintf(
