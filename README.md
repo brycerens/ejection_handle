@@ -2,7 +2,7 @@
 
 Connects a physical button to DCS World using an ESP32-S2 or ESP32-S3 via native USB.
 
-[![3D Printed F-16 Ejection Handle - How It Works](https://youtube.com)](https://www.youtube.com/watch?v=Lbc3bzeiGhE)
+[3D Printed F-16 Ejection Handle - How It Works](https://www.youtube.com/watch?v=Lbc3bzeiGhE)
 
 ## Wiring
 * **Button:** Connect between **GPIO 14** and **GND** (Uses internal pull-up resistor).
